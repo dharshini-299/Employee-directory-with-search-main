@@ -1,0 +1,1 @@
+A modern, responsive employee directory application with advanced search capabilities and role-based access.Features: search by name/department/email, real-time filtering, department filters, dark mode, quick contact (email/phone), and demo roles for Admin, HR, Employee. Works perfectly on all devices.
